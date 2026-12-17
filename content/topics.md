@@ -1,7 +1,6 @@
 # Topic queue (newest ideas at the top of Queue). Posts run Monday, Wednesday, Friday.
 
 ## Queue (take from the top, skip any you cannot verify well)
-1. Buyer agents in Florida after the NAR settlement: what a written buyer agreement means and how agent pay works now. (Buying)
 2. First-time buyer cash needed in Florida: down payment, closing costs, earnest money, inspections, insurance. (Buying)
 3. Wind mitigation and 4-point inspections explained, and how they change your insurance quote. (Insurance and risk)
 4. Florida condo rules after the Surfside law changes: reserves, milestone inspections, what to ask before buying. (Buying)
@@ -27,6 +26,7 @@
 24. Refinance or keep your low rate? How to think about it. (Market)
 
 ## Done
+- 2026-12-17 written-buyer-agreements-florida-agent-pay
 - 2026-12-12 robots-and-home-prices
 - 2026-12-12 why-this-market-is-different
 - 2026-12-12 hurricanes-and-real-estate
