@@ -212,3 +212,8 @@ details p { margin: 0.7rem 0 0; color: var(--muted); }
 .btn-on-dark { border-color: #fff; color: #fff; }
 .btn-on-dark:hover { background: #fff; color: var(--bay); }
 .band p { max-width: 52ch; }
+
+/* Blog lists: smaller titles so long headlines don't stack in a narrow column */
+.paths-blog .path { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.4fr) auto; align-items: start; }
+.paths-blog .path-title { font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.2; }
+@media (max-width: 760px) { .paths-blog .path { grid-template-columns: 1fr; } }

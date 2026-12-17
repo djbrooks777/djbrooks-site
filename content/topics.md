@@ -1,0 +1,35 @@
+# Topic queue (newest ideas at the top of Queue). Posts run Monday, Wednesday, Friday.
+
+## Queue (take from the top, skip any you cannot verify well)
+1. Buyer agents in Florida after the NAR settlement: what a written buyer agreement means and how agent pay works now. (Buying)
+2. First-time buyer cash needed in Florida: down payment, closing costs, earnest money, inspections, insurance. (Buying)
+3. Wind mitigation and 4-point inspections explained, and how they change your insurance quote. (Insurance and risk)
+4. Florida condo rules after the Surfside law changes: reserves, milestone inspections, what to ask before buying. (Buying)
+5. Homestead exemption and Save Our Homes in Pinellas: what a new buyer should expect on the tax bill. (Buying)
+6. How to price your home when the market is slow: comps, days on market, price cuts. (Selling)
+7. Seller costs in Florida: commissions, doc stamps, title, repairs, and what you actually net. (Selling)
+8. Rate buydowns, ARMs, and other ways buyers are handling 7% rates. (Buying)
+9. VA loans in Tampa Bay: basics for military buyers near MacDill and Coast Guard bases. (Buying)
+10. HOA vs CDD fees in Tampa Bay: what they cover and how to read the numbers. (Buying)
+11. New construction vs resale in Pasco and Hillsborough: incentives and what to watch in contracts. (Buying)
+12. Selling an inherited home in Florida: probate basics and what to expect. (Selling)
+13. What to fix and what to skip before listing. (Selling)
+14. Reading the Florida "AS IS" contract: inspection period, contingencies, and your exit options. (Buying)
+15. Is a cash-flowing rental possible in Pinellas right now? How to run the numbers. (Investing)
+16. DSCR loans for rental buyers: how they work and who they fit. (Investing)
+17. Short-term rental rules in Pinellas cities: what to check before you buy. (Investing)
+18. Best time of year to list in Tampa Bay and how seasonal buyers affect the market. (Selling)
+19. Moving to Tampa Bay: a practical relocation checklist. (Local)
+20. Monthly Pinellas County market snapshot (use the latest published monthly data and cite it). (Market)
+21. Flood insurance: how it works, NFIP vs private, and what it costs in Pinellas. (Insurance and risk)
+22. Roof age and insurance: why a 15-year-old roof can kill a deal. (Insurance and risk)
+23. What happens at closing in Florida, step by step. (Buying)
+24. Refinance or keep your low rate? How to think about it. (Market)
+
+## Done
+- 2026-12-12 robots-and-home-prices
+- 2026-12-12 why-this-market-is-different
+- 2026-12-12 hurricanes-and-real-estate
+
+## Requested by DJ (do these first when added)
+(none yet)
