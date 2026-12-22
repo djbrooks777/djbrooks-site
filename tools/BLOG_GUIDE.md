@@ -45,6 +45,21 @@ Light humor is fine. No hype, no clickbait, no "ultimate guide" filler. Use "I" 
 - Original angle: do not repeat a topic already in content/posts/ or marked done in content/topics.md.
 - Mention and link to 1 or 2 related earlier posts using root-absolute links like /blog/slug.html.
 
+## When the topic queue runs low, or a timely story fits better
+DJ approved using current news as a source of topics. Before falling back on an older evergreen topic, or when
+the queue has fewer than 6 topics left, look at what is being published right now and write an ORIGINAL post
+about the subject. Good places to look: Florida Realtors news, NAR research and economists' outlooks, Freddie Mac
+and Fannie Mae weekly or monthly data, Pinellas Realtor Organization and Tampa Bay market reports, Tampa Bay Times
+and other reputable local news on housing, insurance and condo rules, and the Florida Legislature or county sites
+for new laws and fees. Look at what real buyers and sellers are searching and asking about (for example the
+questions that top articles answer) and cover the same question better, with Tampa Bay specifics.
+- This is research, not copying. Never reuse an article's wording, structure, or headline. Rewrite the idea in your
+  own words and cite every source. Quotes follow rule 7.
+- Every fact still has to be verified against the primary source (rules 1 and 2). Skip rumors and single-source claims.
+- Only write about it if it helps a Tampa Bay buyer, seller, or investor and it will still be useful in a few
+  months. Skip celebrity news, politics, and hot takes. No predictions presented as fact (rule 6).
+- Add the new topic idea to content/topics.md Done list with the slug like any other post.
+
 ## File format
 Create content/posts/<slug>.html (slug: lowercase-with-dashes, 3 to 7 words, no dates).
 
