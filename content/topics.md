@@ -1,7 +1,6 @@
 # Topic queue (newest ideas at the top of Queue). Posts run Tuesday and Friday.
 
 ## Queue (take from the top, skip any you cannot verify well)
-4. Florida condo rules after the Surfside law changes: reserves, milestone inspections, what to ask before buying. (Buying)
 5. Homestead exemption and Save Our Homes in Pinellas: what a new buyer should expect on the tax bill. (Buying)
 6. How to price your home when the market is slow: comps, days on market, price cuts. (Selling)
 7. Seller costs in Florida: commissions, doc stamps, title, repairs, and what you actually net. (Selling)
@@ -24,6 +23,7 @@
 24. Refinance or keep your low rate? How to think about it. (Market)
 
 ## Done
+- 2026-12-29 florida-condo-rules-reserves-milestone-inspections
 - 2026-12-25 wind-mitigation-4-point-inspection-florida
 - 2026-12-22 first-time-buyer-cash-needed-florida
 - 2026-12-17 written-buyer-agreements-florida-agent-pay
